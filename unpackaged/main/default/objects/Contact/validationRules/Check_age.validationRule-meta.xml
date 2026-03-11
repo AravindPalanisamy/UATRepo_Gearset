@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Check_age</fullName>
+    <active>true</active>
+    <errorConditionFormula>floor(( TODAY() -  Birthdate  ) / 365.2425) &lt;10</errorConditionFormula>
+    <errorDisplayField>Birthdate</errorDisplayField>
+    <errorMessage>Minimum age should be 10 years</errorMessage>
+</ValidationRule>

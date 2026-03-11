@@ -1,0 +1,44 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body style="height: auto; min-height: auto;">
+<p>Hello {{{Investment__c.Customer_Name__c}}},</p>
+
+<p>&nbsp;</p>
+
+<p>We welcome you to the HDGC Investment Services. We understand your need to achieve your financial goals and would like to be a part along this journey. Our agents would be able to guide you in helping you with understanding the risks and returns on the products that we offer to reach that goal.</p>
+
+<p>But first, please take time to confirm if the details below for you are correct.</p>
+
+<p>&nbsp;</p>
+
+<p>Customer Name -&nbsp;{{{Investment__c.Customer_Name__c}}}</p>
+
+<p>&nbsp;</p>
+
+<p>Date of birth -&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<p>Customer id –&nbsp; (please keep this number safe and during future communication with us, please use this for quicker process for your requests.</p>
+
+<p>&nbsp;</p>
+
+<p>As our growing family of investors continues to reap the fruits of our dynamic style of investing, we deepen our resolve to keep honing our focus in turning every single opportunity into a winning proposition.</p>
+
+<p>We look forward to the continuation of our long and fruitful relationship and to celebrate new laurels together.</p>
+
+<p>&nbsp;</p>
+
+<p>Thank you once again for being an invaluable part of the HDGC Investment Services family.</p>
+
+<p>&nbsp;</p>
+
+<p>Warm Regards</p>
+
+<p>HDGC Investment Services Team</p>
+
+<p>Together we can…</p>
+</body>
+</html>

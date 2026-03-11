@@ -1,0 +1,22 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body style="height: auto; min-height: auto;">Hello&nbsp;&nbsp;{{{Investment__c.Customer_Name__c}}}<br />
+<br />
+We thank you for showing faith in our investment strategies and products. Based on recent discussions we have updated the investment details which are provided below. Request you to validate the below and if there is anything amiss please contact out main office where our Advisor or Regional Manager can guide.<br />
+<br />
+Investment Name -&nbsp;{{{Investment__c.Name}}}<br />
+Investment Type -&nbsp;{{{Investment__c.Investment_Types__c}}}<br />
+Start Date -&nbsp;{{{Investment__c.Start_date__c}}}<br />
+End Date -&nbsp;{{{Investment__c.End_Date__c}}}<br />
+Frequency of investment -&nbsp;{{{Investment__c.Frequency__c}}}<br />
+Installment Amount -&nbsp;{{{Investment__c.Installment_amount__c}}}<br />
+Product -&nbsp;{{{Investment__c.Product__c}}}<br />
+Risk -&nbsp;{{{Investment__c.Risk_Profile__c}}}<br />
+<br />
+Note : Please request your investment details changes before the start of the second installment so that we can analyse and show you pros and cons of the investment changes. &nbsp;Also while communicating with us , please quote us your Customer id for easy reference.<br />
+Thank You<br />
+HDGC Investment Services Team<br />
+Together we can...</body>
+</html>

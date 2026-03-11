@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>UTF-8</encodingKey>
+    <letterhead>Bank_Logo</letterhead>
+    <name>Welcome Mail</name>
+    <style>formalLetter</style>
+    <subject>Welcome to HDGC Investment Services</subject>
+    <textOnly>Hello {!Contact.FirstName},
+
+We welcome you to the HDGC Investment Services.
+
+We understand your need to achieve your financial goals and would like to be a part along this journey.
+Our agents would be able to guide you in helping you with understanding the risks and returns on the products that we offer to reach that goal. But first, please take time to confirm if the details below for you are correct.
+
+Customer Name - {!Contact.FirstName} {!Contact.LastName}
+Date of birth - {!Contact.Birthdate}
+Customer id – {!Contact.Customer_Number__c} (please keep this number safe and during future communication with us, please use this for quicker process for your requests.)
+
+As our growing family of investors continues to reap the fruits of our dynamic style of investing, we deepen our resolve to keep honing our focus in turning every single opportunity into a winning proposition. We look forward to the continuation of our long and fruitful relationship and to celebrate new laurels together.
+
+Thank you once again for being an invaluable part of the HDGC Investment Services family.
+
+Warm Regards
+HDGC Investment Services Team
+Together we can…</textOnly>
+    <type>html</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

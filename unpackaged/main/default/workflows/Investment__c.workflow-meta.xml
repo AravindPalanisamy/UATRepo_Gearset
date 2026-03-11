@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>Change_in_Investment_Details</fullName>
+        <description>Change in Investment Details</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Customer_Name__c</field>
+            <type>contactLookup</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Changed_In_investment_1672424286399</template>
+    </alerts>
+    <alerts>
+        <fullName>Existing_Investment_is_Completed</fullName>
+        <description>Existing Investment is Completed</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Customer_Name__c</field>
+            <type>contactLookup</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/New_Investment_1672423539428</template>
+    </alerts>
+    <alerts>
+        <fullName>New_Investment</fullName>
+        <description>New Investment</description>
+        <protected>false</protected>
+        <recipients>
+            <field>Customer_Name__c</field>
+            <type>contactLookup</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/New_Ivestment_1672424083026</template>
+    </alerts>
+</Workflow>

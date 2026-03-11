@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>LinkedIn Post</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>LinkedIn Posts</value>
+    </caseValues>
+    
+    
+    
+    
+    <layouts>
+        <layout>LinkedIn Post Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- Post Content --></label>
+            <section>Post Content</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>

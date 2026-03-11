@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>UTF-8</encodingKey>
+    <letterhead>Bank_Logo</letterhead>
+    <name>Change in Investment Details</name>
+    <style>freeForm</style>
+    <subject>Change request for Investment {!Investment__c.Name} received for {!Investment__c.Customer_Id__c}</subject>
+    <textOnly>Hello {!Investment__c.Customer_Name__c}
+We thank you for showing faith in our investment strategies and products. Based on recent discussions we have updated the investment details which are provided below. Request you to validate the below and if there is anything amiss please contact out main office where our Advisor or Regional Manager can guide.
+
+Investment Name - {!Investment__c.Name}
+Investment Type - {!Investment__c.Investment_Types__c}
+Start Date - {!Investment__c.Start_date__c}
+End Date - {!Investment__c.End_Date__c}
+Frequency of investment - {!Investment__c.Frequency__c}
+Installment Amount - {!Investment__c.Installment_amount__c}
+Product - {!Investment__c.Product__c}
+Risk - {!Investment__c.Risk_Profile__c}
+
+Note : Please request your investment details changes before the start of the second installment so that we can analyse and show you pros and cons of the investment changes.  Also while communicating with us , please quote us your Customer id for easy reference.
+Thank You
+HDGC Investment Services Team
+Together we can...</textOnly>
+    <type>html</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

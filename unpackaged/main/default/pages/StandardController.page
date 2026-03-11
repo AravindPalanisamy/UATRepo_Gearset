@@ -1,0 +1,22 @@
+<apex:page standardController="Account" recordSetVar="accRecords" rendered="true" setup="true" >
+    <apex:sectionHeader title="Account" subtitle="Create Record" />
+    <apex:form >
+        <apex:pageBlock title="Enter Details" tabStyle="case" rendered="true">
+            <apex:pageBlockButtons >
+                <apex:commandButton value="Save" reRender="one" />
+                <apex:commandButton value="Cancel"/>
+                <apex:commandButton value="View"/>
+            </apex:pageBlockButtons> 
+            <apex:pageBlockSection >
+                           <apex:inputText value="{!account.Name}" />
+               				
+			</apex:pageBlockSection>
+            
+        </apex:pageBlock>
+        <apex:dataTable value="{!accRecords}" var="acc" width="500" first="1" bgcolor="red" border="3px" >
+                                <apex:column value="{!acc.Name}"/>
+            					<apex:column value="{!acc.Phone}"/>
+            </apex:dataTable>
+    </apex:form>
+    
+</apex:page>

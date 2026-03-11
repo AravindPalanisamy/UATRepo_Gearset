@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>HouseHold</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>HouseHold</value>
+    </caseValues>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <quickActions>
+        <label><!-- Create Account --></label>
+        <name>Create_Account</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Create Beneficiary --></label>
+        <name>Create_Beneficiary</name>
+    </quickActions>
+    <startsWith>Vowel</startsWith>
+    <validationRules>
+        <errorMessage><!-- Please Choose Cutomer Name first --></errorMessage>
+        <name>Check_Address</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Give 10 digits and valid Phone Number --></errorMessage>
+        <name>Check_Phone_Number</name>
+    </validationRules>
+    <webLinks>
+        <label><!-- Account_report_Link --></label>
+        <name>Account_report_Link</name>
+    </webLinks>
+    <webLinks>
+        <label><!-- Billing --></label>
+        <name>Billing</name>
+    </webLinks>
+</CustomObjectTranslation>

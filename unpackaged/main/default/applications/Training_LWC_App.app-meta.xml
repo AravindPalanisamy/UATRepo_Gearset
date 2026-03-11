@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionOverrides>
+        <actionName>Tab</actionName>
+        <content>new_home</content>
+        <formFactor>Large</formFactor>
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        <type>Flexipage</type>
+        <pageOrSobjectType>standard-home</pageOrSobjectType>
+    </actionOverrides>
+    <brand>
+        <headerColor>#0070D2</headerColor>
+        <logo>lwc</logo>
+        <logoVersion>1</logoVersion>
+        <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
+    </brand>
+    <formFactors>Small</formFactors>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>Training LWC App</label>
+    <navType>Standard</navType>
+    <tabs>DataSet</tabs>
+    <tabs>CSS</tabs>
+    <tabs>HTML_Template_Tab</tabs>
+    <tabs>Composition</tabs>
+    <tabs>Java_Script</tabs>
+    <tabs>Work_With_DOM</tabs>
+    <tabs>Access_Salesforce_Resource</tabs>
+    <tabs>Communication_With_Event</tabs>
+    <tabs>Work_With_SF_Data</tabs>
+    <tabs>Note__c</tabs>
+    <uiType>Lightning</uiType>
+    <utilityBar>Demo_App_UtilityBar</utilityBar>
+</CustomApplication>

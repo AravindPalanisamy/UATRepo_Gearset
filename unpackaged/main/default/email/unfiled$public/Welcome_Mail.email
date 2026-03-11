@@ -1,0 +1,14 @@
+<table border="0" cellpadding="5" width="600" cellspacing="5" height="400" >
+<tr valign="top" height="50" >
+<td tEditID="c1r1" style=" background-color:#FFFFFF; bEditID:r3st1; color:#000000; bLabel:main; font-size:12pt; font-family:arial;" aEditID="c1r1" locked="0" >
+<![CDATA[]]></td>
+</tr>
+<tr valign="top" height="300" >
+<td tEditID="c1r2" style=" background-color:#FFFFFF; bEditID:r3st1; color:#000000; bLabel:main; font-size:12pt; font-family:arial;" aEditID="c1r2" locked="0" >
+<![CDATA[<div style=""><font face="arial">Hello {!Contact.FirstName},</font></div><div style=""><font face="arial"><br></font></div><div style=""><font face="arial">We welcome you to the HDGC Investment Services.</font></div><div style=""><font face="arial"><br></font></div><div style=""><font face="arial">We understand your need to achieve your financial goals and would like to be a part along this journey.</font></div><div style=""><font face="arial">Our agents would be able to guide you in helping you with understanding the risks and returns on the products that we offer to reach that goal. But first, please take time to confirm if the details below for you are correct.</font></div><div style=""><font face="arial"><br></font></div><div style=""><font face="arial">Customer Name - {!Contact.FirstName} {!Contact.LastName</font></div><div style=""><font face="arial">Date of birth - {!Contact.Birthdate}</font></div><div style=""><font face="arial">Customer id – {!Contact.Customer_Number__c} (please keep this number safe and during future communication with us, please use this for quicker process for your requests.)</font></div><div style=""><font face="arial"><br></font></div><div style=""><font face="arial">As our growing family of investors continues to reap the fruits of our dynamic style of investing, we deepen our resolve to keep honing our focus in turning every single opportunity into a winning proposition. We look forward to the continuation of our long and fruitful relationship and to celebrate new laurels together.</font></div><div style=""><font face="arial"><br></font></div><div style=""><font face="arial">Thank you once again for being an invaluable part of the HDGC Investment Services family.</font></div><div style=""><font face="arial"><br></font></div><div style=""><font face="arial">Warm Regards</font></div><div style=""><font face="arial">HDGC Investment Services Team</font></div><div style=""><font face="arial">Together we can…</font></div>]]></td>
+</tr>
+<tr valign="top" height="50" >
+<td tEditID="c1r3" style=" background-color:#FFFFFF; bEditID:r3st1; color:#000000; bLabel:main; font-size:12pt; font-family:arial;" aEditID="c1r3" locked="0" >
+<![CDATA[]]></td>
+</tr>
+</table>

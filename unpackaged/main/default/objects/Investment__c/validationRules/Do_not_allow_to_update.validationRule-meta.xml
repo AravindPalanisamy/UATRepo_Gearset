@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Do_not_allow_to_update</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(update_investment__c  = true, true,false)</errorConditionFormula>
+    <errorMessage>You can&#39;t update, because investment has two or more than two completed transactions</errorMessage>
+</ValidationRule>

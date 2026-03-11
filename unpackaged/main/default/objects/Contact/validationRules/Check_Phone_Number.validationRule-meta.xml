@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Check_Phone_Number</fullName>
+    <active>false</active>
+    <errorConditionFormula>OR(LEN( Phone )&lt;10 , LEN(Phone)&gt;10)</errorConditionFormula>
+    <errorDisplayField>Phone</errorDisplayField>
+    <errorMessage>Give 10 digits and valid Phone Number</errorMessage>
+</ValidationRule>

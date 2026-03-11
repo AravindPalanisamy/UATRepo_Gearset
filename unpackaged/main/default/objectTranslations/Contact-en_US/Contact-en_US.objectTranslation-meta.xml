@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Customer</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Customer</value>
+    </caseValues>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <quickActions>
+        <label><!-- Create Account --></label>
+        <name>Create_Account</name>
+    </quickActions>
+    <quickActions>
+        <label><!-- Update Record --></label>
+        <name>Update_record</name>
+    </quickActions>
+    <recordTypes>
+        <label><!-- Rc1 --></label>
+        <name>Rc1</name>
+    </recordTypes>
+    <recordTypes>
+        <label><!-- rc2 --></label>
+        <name>rc2</name>
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- Please Choose Account Name first --></errorMessage>
+        <name>Check_Address</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Give 10 digits and valid Phone Number --></errorMessage>
+        <name>Check_Phone_Number</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Minimum age should be 10 years --></errorMessage>
+        <name>Check_age</name>
+    </validationRules>
+</CustomObjectTranslation>

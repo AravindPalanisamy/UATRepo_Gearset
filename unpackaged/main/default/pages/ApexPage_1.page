@@ -1,0 +1,22 @@
+<apex:page setup="true" sidebar="true" title="Apex:Page Reference" standardController="Account" rendered="true" apiVersion="60"
+           applyHtmlTag="true" renderAs="" showHeader="true" readOnly="true"  >
+    
+    <apex:sectionHeader title="Account Object" subtitle="Account Records" rendered="true"
+                        description="This is account related Section" help="Need Help?"  />
+    
+    <apex:pageBlock title="1St Page" tabStyle="Opportunity" rendered="true" mode="detail, maindetail, edit"
+                    helpTitle="Need Help???" helpUrl="www.salesforce.com" dir="LTR">
+        
+        <apex:pageBlockSection title="1st" collapsible="true" columns="2" rendered="true">
+            This is the Vf page.
+    	</apex:pageBlockSection>   
+        
+        <apex:pageBlockSection title="2st">
+               <h1>kjgdifu</h1>
+    	</apex:pageBlockSection>
+        <h1>
+            isdhio
+        </h1>
+    </apex:pageBlock>
+   
+</apex:page>

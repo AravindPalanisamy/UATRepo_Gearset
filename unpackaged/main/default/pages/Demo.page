@@ -1,0 +1,20 @@
+<apex:page >
+     <apex:tabPanel switchType="Sever">
+    <apex:tab label="Tab1" >
+        <h1>
+            Hiii Hello guys 1
+        </h1>
+    </apex:tab>
+         <apex:tab label="Tab2">
+        <h1>
+            Hiii Hello guys2
+        </h1>
+    </apex:tab>
+         <apex:tab label="Tba3">
+        <h1>
+            Hiii Hello guys3
+        </h1>
+    </apex:tab>
+    </apex:tabPanel>
+    
+</apex:page>

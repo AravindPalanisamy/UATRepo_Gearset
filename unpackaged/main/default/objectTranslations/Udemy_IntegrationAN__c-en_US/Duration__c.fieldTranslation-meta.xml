@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+        <help><!-- This is the field created from Custom Metadata --></help>
+        <label><!-- Duration --></label>
+        <name>Duration__c</name>
+    </CustomFieldTranslation>

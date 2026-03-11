@@ -1,0 +1,26 @@
+<apex:page setup="true" sidebar="false">
+    <apex:sectionHeader title="CommandButtons"/>
+     <!-- If we use button it come inside the Apex:Form  tag-->
+    
+    <apex:form id="one">
+      
+        <apex:pageBlock title="PageBlockButton" >
+            <apex:pageBlockButtons location="top" dir="RTL">
+                <apex:commandButton value="Submit"/>
+                <apex:commandButton value="Cancel"/>
+            </apex:pageBlockButtons>
+         
+            <apex:pageBlockButtons location="Bottom" dir="LTR">
+                <apex:commandButton value="Okey"/>
+                <apex:commandButton value="Done"/>
+            </apex:pageBlockButtons>
+            
+             	Content 1 <br/>
+                content 2 <br/>
+           <!-- <apex:facet name="footer">corporate@2023</apex:facet> -->
+        </apex:pageBlock>
+    </apex:form>
+    
+    
+ 
+</apex:page>

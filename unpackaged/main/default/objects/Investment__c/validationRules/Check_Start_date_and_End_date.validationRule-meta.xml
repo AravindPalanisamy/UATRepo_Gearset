@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Check_Start_date_and_End_date</fullName>
+    <active>true</active>
+    <errorConditionFormula>Start_date__c &gt; End_Date__c   || IF(ISPICKVAL(Frequency__c, &quot;Yearly&quot;),  Start_date__c +365&gt; End_Date__c,false)</errorConditionFormula>
+    <errorDisplayField>End_Date__c</errorDisplayField>
+    <errorMessage>Should Check Start Date must be smaller than  the End date and if You choose &quot;Yearly&quot; in frequency then End date must be above One Year from the Start Date and start date should be today or above today</errorMessage>
+</ValidationRule>

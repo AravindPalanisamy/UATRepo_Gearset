@@ -1,0 +1,24 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body style="height: auto; min-height: auto;">Hello&nbsp;{{{Investment__c.Customer_Name__c}}}<br />
+We thank you for showing faith in our investment strategies and products. Based on recent discussions we have placed your request for new Investment with the below details with concerned organization.<br />
+Investment Name -&nbsp;{{{Investment__c.Name}}}<br />
+Investment Type -&nbsp;{{{Investment__c.Investment_Types__c}}}<br />
+Start Date -&nbsp;{{{Investment__c.Start_date__c}}}<br />
+End Date -&nbsp;{{{Investment__c.End_Date__c}}}<br />
+Frequency of investment -&nbsp;{{{Investment__c.Frequency__c}}}<br />
+Installment Amount -&nbsp;{{{Investment__c.Installment_amount__c}}}<br />
+Total Amount to be invested -&nbsp;{{{Investment__c.Total_amount_to_be_invested__c}}}<br />
+Product -&nbsp;{{{Investment__c.Product__c}}}<br />
+Risk -&nbsp;{{{Investment__c.Risk_Profile__c}}}<br />
+<br />
+Please confrim the same amd if there are any change that you would like to include for these investments, please call our advisors or contact your regional manager in HFGC Investment Services(main office). Contact details are mentioned in the email signatures. Please remember to quote your customer id (it is in the subject of this email and starts with CST).<br />
+Note: For any change in investment details , you must contact us before your second installment. For investment with a single installment, changes can be done in branch locations and requires visit with prior appointment.<br />
+<br />
+Thank You<br />
+HDGC Investment Services Team<br />
+Together we can...<br />
+&nbsp;</body>
+</html>

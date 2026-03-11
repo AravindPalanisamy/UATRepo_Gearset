@@ -1,0 +1,16 @@
+<apex:page controller="ContactController"  docType="html-5.0">
+    <apex:form id="re">
+        <apex:pageBlock >
+           Enter name to Search: <apex:inputText value="{!SearchWord}" /><br/>
+        </apex:pageBlock>
+       <apex:commandButton value="Search" action="{!AccountRecord}"  /> 
+        <apex:commandButton value="clear" immediate="true" />
+    </apex:form>
+    <apex:pageBlock >
+         <apex:pageBlockSection >
+     <apex:pageBlockTable value="{!accList}" var="acc">
+    <apex:column value="{!acc.Name}" />
+         <apex:column value="{!acc.Phone}" />
+    </apex:pageBlockTable></apex:pageBlockSection>
+    </apex:pageBlock>
+</apex:page>

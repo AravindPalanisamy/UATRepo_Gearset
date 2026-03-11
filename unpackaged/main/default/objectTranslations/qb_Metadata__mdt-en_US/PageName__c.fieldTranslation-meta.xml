@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+        <help><!-- The field will have the value for the VF page where we wanted to redirect our application after authentication. --></help>
+        <label><!-- PageName --></label>
+        <name>PageName__c</name>
+    </CustomFieldTranslation>

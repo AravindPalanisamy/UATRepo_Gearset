@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Udemy IntegrationAN</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Udemy Integrations</value>
+    </caseValues>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <layouts>
+        <layout>Udemy IntegrationAN Layout</layout>
+        <sections>
+            <label><!-- Custom Links --></label>
+            <section>Custom Links</section>
+        </sections>
+        <sections>
+            <label><!-- SSN Information --></label>
+            <section>SSN Information</section>
+        </sections>
+        <sections>
+            <label><!-- Udemy Course --></label>
+            <section>Udemy Course</section>
+        </sections>
+        <sections>
+            <label><!-- Udemy Integration --></label>
+            <section>Udemy Integration</section>
+        </sections>
+    </layouts>
+    <startsWith>Consonant</startsWith>
+</CustomObjectTranslation>
